@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VidFix | Deterministic Video Generation SaaS
 
-## Getting Started
+![VidFix Banner](C:\Users\a867985\.gemini\antigravity\brain\cacfe662-a2de-4326-8137-a7d967c7abf2\vidfix_banner_1774331162878.png)
 
-First, run the development server:
+### Generate marketing videos in seconds with deterministic precision.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+VidFix is a state-of-the-art AI Video Generator designed for the modern web. It allows marketing teams, developers, and creators to transform images and short copy into high-quality marketing videos using an automated processing pipeline.
+
+## 🚀 Key Features
+
+- **Multi-Step Project Wizard**: A guided experience to define your video's goal, assets, and branding.
+- **Deterministic Engine**: Built-in video processing logic that ensures consistent, high-standard output every time.
+- **Premium Dashboard**: Manage projects, track generation progress, and view analytics in a sleek, glassmorphic UI.
+- **Magic-Link Authentication**: Frictionless login for a seamless user onboarding experience.
+- **Stripe-Powered SaaS**: Integrated subscription management, seat-based billing, and credit-based video generation.
+- **Advanced Processing**: Powered by FFmpeg for low-level video manipulation and optimization.
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Animation**: [Framer Motion](https://www.framer.com/motion/)
+- **Database**: [Prisma](https://www.prisma.io/) with **PostgreSQL**
+- **Authentication**: Magic link via **NextAuth.js**
+- **Video Engine**: [FFmpeg](https://ffmpeg.org/) (via `fluent-ffmpeg`)
+- **Payments**: [Stripe](https://stripe.com/)
+
+## 📦 Getting Started
+
+### Prerequisites
+
+- Node.js 20.9.0 or higher
+- PostgreSQL database
+- FFmpeg installed on your system
+- Stripe account (for billing)
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/vidfix.git
+   cd vidfix
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Set up environment variables:
+   Copy `.env.example` to `.env` and fill in your credentials:
+   ```bash
+   cp .env.example .env
+   ```
+
+4. Initialize the database:
+   ```bash
+   npx prisma db push
+   ```
+
+5. Run the development server:
+   ```bash
+   npm run dev
+   ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛣️ Roadmap
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [ ] AI-assisted script generation
+- [ ] Direct export to social media platforms
+- [ ] Team collaboration workspaces
+- [ ] Stock library integration (Pexels/Unsplash)
 
-## Learn More
+## 📄 License
 
-To learn more about Next.js, take a look at the following resources:
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with ❤️ by the VidFix Team.
